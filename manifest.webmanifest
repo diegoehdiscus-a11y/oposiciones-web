@@ -1,0 +1,17 @@
+{
+  "name": "Centro de control · Oposiciones",
+  "short_name": "Oposiciones",
+  "description": "Planifica, cronometra y analiza tu preparación de oposiciones.",
+  "lang": "es",
+  "start_url": "./centro-control-oposiciones.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f2f4f1",
+  "theme_color": "#1d5a3d",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
